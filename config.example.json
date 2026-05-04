@@ -1,0 +1,8 @@
+{
+  "source_app": "invoicebot",
+  "taobao_runner": "~/Library/Application Support/taobao/cli/taobao-runner",
+  "runtime_dir": "./runtime",
+  "interval_minutes": 30,
+  "scan_days": 30,
+  "dry_run": true
+}
